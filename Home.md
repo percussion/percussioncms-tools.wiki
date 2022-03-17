@@ -2,5 +2,5 @@ Welcome to the percussioncms-tools wiki!
 
 ## Developer Tips
 
-* Server Administrator Tool
+* [Debugging Server Admin](Server-Admin-Tool.md)
 
